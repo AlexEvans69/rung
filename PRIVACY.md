@@ -1,6 +1,6 @@
 # Privacy policy: Rung SERP Counter
 
-Last updated: 12 October 2026
+Last updated: 5 December 2026
 
 Rung is a browser extension that numbers organic results on Google Search pages and lets you attach notes to a page or website.
 
@@ -38,4 +38,4 @@ If this policy changes, the new version is published in this repository with a n
 
 ## Contact
 
-Questions: open an issue at https://github.com/AlexEvans69/serp-counter-tool/issues
+Questions: open an issue at https://github.com/AlexEvans69/rung/issues

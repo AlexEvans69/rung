@@ -2,7 +2,7 @@
   "name": "rung",
   "version": "4.2.4",
   "description": "Rung: numbers organic search results and pins notes to any page or site",
-  "author": "Alexey Bogomolov",
+  "author": "Aliaksei Bahamolau",
   "private": true,
   "type": "module",
   "scripts": {
